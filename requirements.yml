@@ -23,7 +23,7 @@ dependencies:
   - requests <=2.34.2
   # development dependencies
   - pytest <=9.1.1
-  - pytest-xdist <=3.8.0
+  - pytest-xdist <=3.9.0
   - pytest-cov <=7.1.0
   - ruff =0.14.1
   - typeguard <=4.6.0
